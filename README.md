@@ -1,16 +1,27 @@
-## Hi there 👋
-
-<!--
-**Shaik66-pro/Shaik66-pro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+          +*++*+****+*++=
+      ++*****#%####**#***++=
+ =**###**###%%%###****###***#*+
+ #%%%%%#%%%########%%%#########     shaik@github -------------------------------
++%%@@@@@@@@@%%%%%@@@%%%%%%%###%#    Name ........... Shaik Sameer
++%@@@@@@%%%%%%%%%%%%%%%%@@@%%#%##   Role ........... Python / AI App Developer
+ #%@@@%#***+++++====++++*%@%%%%%*   Education ...... B.Tech ECE, Maari Laxman Reddy Institute Of Technology(MLRIT)
+ *%@%**++++====--::------+#%%%%#    Host ........... Hyderabad, India
+ #@%#++++======-::-----::-=*%%%
+ #@%++****+===-------------+#@%     Languages ...... Python, JavaScript, SQL
+ *%#*####%%%#**++*##%###**+-*%#     Backend ........ FastAPI, Flask, Django
+ #%*+*##%%#%#%%%#######****#%#+     Frontend ....... React.js, HTML, CSS, Bootstrap
+ *#+==****#*#%#+##**##**++=+#+*     Database ....... MySQL, SQLite
+  ++=-:-===+##=:-#+=---===-+=+      Tools .......... Git, Postman, Swagger
+  -=++==++***+-::-+**+==-=+==       Concepts ....... REST APIs, JWT, RBAC, OOP
+  ======+++*##++*#*++**++=--=
+   ++++#%%#####***#**#*++===        Experience ..... Python Full Stack Intern
+    *+*%#%%+==---==*##%+===+        Achievement .... 1st, National Robotics
+    +###***++======-=+#**+#         Leadership ..... Led 85+ student members
+     +%@%**++****+===*#%%*-
+     -+#@%*++======+*%@%*-:         Contact -------------------------------------
+    =-*=+#%%#****##%%#**+:-         LinkedIn ....... shaik-sameer-401953301
+    -:**==+*##%%%###***=:-*         Portfolio ...... shaik-sameer-portfolio.vercel.app
+    =:-#*++++*********=:--
+    +::-**+++++*****+::--*
+    +-=+=***+****++=+*=-=
+    ++##+==+++++====+**=*
