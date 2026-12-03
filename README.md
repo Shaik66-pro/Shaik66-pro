@@ -4,7 +4,7 @@
  #%%%%%#%%%########%%%#########     shaik@github -------------------------------
 +%%@@@@@@@@@%%%%%@@@%%%%%%%###%#    Name ........... Shaik Sameer
 +%@@@@@@%%%%%%%%%%%%%%%%@@@%%#%##   Role ........... Python / AI App Developer
- #%@@@%#***+++++====++++*%@%%%%%*   Education ...... B.Tech ECE, Maari Laxman Reddy Institute Of Technology(MLRIT)
+ #%@@@%#***+++++====++++*%@%%%%%*   Education ...... B.Tech ECE, Marri Laxman Reddy Institute Of Technology(MLRIT)
  *%@%**++++====--::------+#%%%%#    Host ........... Hyderabad, India
  #@%#++++======-::-----::-=*%%%
  #@%++****+===-------------+#@%     Languages ...... Python, JavaScript, SQL
